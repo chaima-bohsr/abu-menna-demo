@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="icon" type="image/png" href="./Asset/photo.png" />
+    <title>أبو منة</title>
+  </head>
+  <body class="bg-[#FFFDF7] text-amber-950">
+    <!-- marquee -->
+    <div
+      dir="ltr"
+      class="bg-amber-950 py-1 leading-none text-amber-50 overflow-hidden sticky top-0 inset-x-0 z-50"
+    >
+      <div class="marquee-track text-[11px] sm:text-xs font-bold">
+        <span class="mx-3">🛍️ توصيل سريع إلى 69 ولاية</span>
+        <span class="mx-3">💰 الدفع عند الاستلام</span>
+        <span class="mx-3">أهلاً بك في متجر أبو منة👋</span>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="sticky top-3 p-2 z-40">
+      <nav
+        class="w-full mx-auto px-2 py-3 flex items-center justify-between bg-amber-50/95 backdrop-blur rounded-2xl shadow-sm"
+      >
+        <a
+          href="#"
+          class="inline-flex items-center deco text-2xl sm:text-3xl text-amber-950 font-bold"
+        >
+          <span>أبو منة</span>
+        </a>
+        <span class="mag-wave-wrap">
+          <a
+            href="#order"
+            class="inline-flex items-center gap-1.5 bg-gradient-to-br from-emerald-500 via-emerald-600 to-green-700 hover:from-emerald-400 hover:to-green-800 text-white text-xs sm:text-sm font-bold px-3 sm:px-4 py-2 rounded-[10px] shadow-xs transition"
+          >
+            <i
+              class="fab fa-whatsapp text-sm sm:text-base"
+              aria-hidden="true"
+            ></i>
+            <span>اطلب الآن</span>
+          </a>
+        </span>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section
+      class="px-4 py-3 pt-0 md:py-6 grid grid-cols-1 md:grid-cols-2 items-center gap-2 md:gap-6"
+    >
+      <div class="text-center md:text-right md:pr-3 space-y-2.5 sm:space-y-3">
+        <div
+          class="inline-flex items-center justify-center md:justify-start gap-1.5"
+        >
+          <span class="w-6 sm:w-8 h-[1px] bg-amber-800"></span>
+          <span class="text-xs font-bold text-amber-800 whitespace-nowrap">
+            جودة مضمونة <span dir="ltr">100%</span>
+          </span>
+          <span class="w-6 sm:w-8 h-[1px] bg-amber-800"></span>
+        </div>
+
+        <h1
+          class="text-3xl sm:text-4xl font-extrabold text-amber-950 leading-snug"
+        >
+          أبو منة... تجربة استثنائية تصل إلى باب بيتك
+        </h1>
+
+        <p
+          class="py-1 sm:py-3 text-sm sm:text-base text-amber-900/85 leading-relaxed max-w-xl mx-auto md:mx-0"
+        >
+          في أبو منة نختار لك الأفضل من حيث الجودة والإتقان ليصلك كما تتوقعه
+          تماماً، مع خدمة توصيل سريعة لجميع الولايات والدفع عند الاستلام.
+        </p>
+      </div>
+
+      <!-- Photo -->
+      <div class="flex justify-center">
+        <img
+          class="mix-blend-multiply mx-auto w-44 sm:w-64 md:w-80 h-auto object-contain honey-float"
+          src="./Asset/photo.png"
+          alt="أبو منة "
+        />
+      </div>
+    </section>
+
+    <!-- form -->
+    <section id="order" dir="rtl" class="px-4 py-10">
+      <div class="max-w-xl mx-auto">
+        <p class="text-center text-sm text-amber-900 font-semibold mb-3">
+          اطلب الآن بسهولة، وسنتواصل معك لتأكيد الطلب قبل الإرسال.
+        </p>
+
+        <div
+          class="relative bg-amber-50/95 border border-amber-900/15 rounded-2xl p-3 sm:p-5 shadow-sm text-amber-950"
+        >
+          <span
+            aria-hidden="true"
+            class="absolute top-3 right-3 w-7 h-7 rounded-full bg-gradient-to-br from-amber-200/80 via-[#FFFDF7] to-amber-100 border border-amber-500/35 text-amber-800 inline-flex items-center justify-center shadow-[0_2px_8px_rgba(180,83,9,0.14)]"
+          >
+            <i class="fa-solid fa-award text-xs"></i>
+          </span>
+
+          <p
+            class="text-center text-xs sm:text-sm font-semibold text-amber-900/85 mt-5 sm:mt-1 mb-8"
+          >
+            أدخل معلوماتك لإتمام الطلب.
+          </p>
+          <form id="form" class="flex flex-col space-y-3 lg:space-y-5">
+            <!-- الاسم واللقب -->
+            <div class="relative w-full pb-3">
+              <input
+                id="name"
+                type="text"
+                required
+                placeholder=" "
+                class="peer w-full pl-3 pr-9 pt-4 pb-1 text-xs sm:text-sm font-medium text-amber-950 focus:text-amber-950 bg-[#FFFDF7] border border-amber-950/25 rounded-xl outline-none transition-all duration-300 focus:border-amber-700 focus:shadow-[0_0_14px_rgba(180,83,9,0.28)]"
+              />
+              <label
+                for="name"
+                class="absolute text-xs text-amber-900/70 right-9 top-3.5 pointer-events-none transition-all duration-200 origin-right peer-focus:-translate-y-2.5 peer-focus:scale-75 peer-focus:text-amber-800 peer-not-placeholder-shown:-translate-y-2.5 peer-not-placeholder-shown:scale-75 peer-not-placeholder-shown:text-amber-800 peer-valid:-translate-y-2.5 peer-valid:scale-75 peer-valid:text-amber-800"
+              >
+                الاسم واللقب
+              </label>
+              <i
+                class="fa-regular fa-user absolute right-3 top-4 text-amber-900/60 text-xs pointer-events-none transition-colors duration-200 peer-focus:text-amber-800 peer-valid:text-amber-800"
+              ></i>
+              <span
+                id="name-error"
+                class="absolute right-1 bottom-0 text-[10px] text-red-600 hidden"
+              >
+                يرجى إدخال الاسم واللقب
+              </span>
+            </div>
+
+            <!-- رقم الهاتف -->
+            <div class="relative w-full pb-3">
+              <input
+                id="phone"
+                type="tel"
+                inputmode="numeric"
+                maxlength="10"
+                required
+                placeholder=" "
+                class="peer w-full pl-3 pr-9 pt-4 pb-1 text-xs sm:text-sm font-medium text-amber-950 focus:text-amber-950 bg-[#FFFDF7] border border-amber-950/25 rounded-xl outline-none transition-all duration-300"
+              />
+              <label
+                for="phone"
+                class="absolute text-xs text-amber-900/70 right-9 top-3.5 pointer-events-none transition-all duration-200 origin-right peer-focus:-translate-y-2.5 peer-focus:scale-75 peer-focus:text-amber-800 peer-not-placeholder-shown:-translate-y-2.5 peer-not-placeholder-shown:scale-75 peer-not-placeholder-shown:text-amber-800 peer-valid:-translate-y-2.5 peer-valid:scale-75 peer-valid:text-amber-800"
+              >
+                رقم الهاتف
+              </label>
+              <i
+                class="fa-solid fa-phone-flip absolute right-3 top-4 text-amber-900/60 text-xs pointer-events-none transition-colors duration-200 peer-focus:text-amber-800 peer-valid:text-amber-800"
+              ></i>
+              <span
+                id="phone-error"
+                class="absolute right-1 bottom-0 text-[10px] text-red-600 hidden"
+              >
+                يجب أن يتكون الرقم من 10 أرقام
+              </span>
+            </div>
+
+            <!-- الولاية -->
+            <div class="relative w-full pb-3">
+              <select
+                id="wilaya"
+                required
+                class="peer px-3 pt-4 pb-1 text-xs sm:text-sm font-medium w-full bg-[#FFFDF7] border border-amber-950/25 rounded-xl text-amber-950 focus:text-amber-950 outline-none transition-all duration-300 focus:border-amber-700 focus:shadow-[0_0_14px_rgba(180,83,9,0.28)]"
+              >
+                <option value="" disabled selected hidden></option>
+                <option value="01 - أدرار">01 - أدرار</option>
+                <option value="02 - الشلف">02 - الشلف</option>
+                <option value="03 - الأغواط">03 - الأغواط</option>
+                <option value="04 - أم البواقي">04 - أم البواقي</option>
+                <option value="05 - باتنة">05 - باتنة</option>
+                <option value="06 - بجاية">06 - بجاية</option>
+                <option value="07 - بسكرة">07 - بسكرة</option>
+                <option value="08 - بشار">08 - بشار</option>
+                <option value="09 - البليدة">09 - البليدة</option>
+                <option value="10 - البويرة">10 - البويرة</option>
+                <option value="11 - تمنراست">11 - تمنراست</option>
+                <option value="12 - تبسة">12 - تبسة</option>
+                <option value="13 - تلمسان">13 - تلمسان</option>
+                <option value="14 - تيارت">14 - تيارت</option>
+                <option value="15 - تيزي وزو">15 - تيزي وزو</option>
+                <option value="16 - الجزائر">16 - الجزائر</option>
+                <option value="17 - الجلفة">17 - الجلفة</option>
+                <option value="18 - جيجل">18 - جيجل</option>
+                <option value="19 - سطيف">19 - سطيف</option>
+                <option value="20 - سعيدة">20 - سعيدة</option>
+                <option value="21 - سكيكدة">21 - سكيكدة</option>
+                <option value="22 - سيدي بلعباس">22 - سيدي بلعباس</option>
+                <option value="23 - عنابة">23 - عنابة</option>
+                <option value="24 - قالمة">24 - قالمة</option>
+                <option value="25 - قسنطينة">25 - قسنطينة</option>
+                <option value="26 - المدية">26 - المدية</option>
+                <option value="27 - مستغانم">27 - مستغانم</option>
+                <option value="28 - المسيلة">28 - المسيلة</option>
+                <option value="29 - معسكر">29 - معسكر</option>
+                <option value="30 - ورقلة">30 - ورقلة</option>
+                <option value="31 - وهران">31 - وهران</option>
+                <option value="32 - البيض">32 - البيض</option>
+                <option value="33 - إليزي">33 - إليزي</option>
+                <option value="34 - برج بوعريريج">34 - برج بوعريريج</option>
+                <option value="35 - بومرداس">35 - بومرداس</option>
+                <option value="36 - الطارف">36 - الطارف</option>
+                <option value="37 - تندوف">37 - تندوف</option>
+                <option value="38 - تيسمسيلت">38 - تيسمسيلت</option>
+                <option value="39 - الوادي">39 - الوادي</option>
+                <option value="40 - خنشلة">40 - خنشلة</option>
+                <option value="41 - سوق أهراس">41 - سوق أهراس</option>
+                <option value="42 - تيبازة">42 - تيبازة</option>
+                <option value="43 - ميلة">43 - ميلة</option>
+                <option value="44 - عين الدفلى">44 - عين الدفلى</option>
+                <option value="45 - النعامة">45 - النعامة</option>
+                <option value="46 - عين تموشنت">46 - عين تموشنت</option>
+                <option value="47 - غرداية">47 - غرداية</option>
+                <option value="48 - غليزان">48 - غليزان</option>
+                <option value="49 - المغير">49 - المغير</option>
+                <option value="50 - المنيعة">50 - المنيعة</option>
+                <option value="51 - أولاد جلال">51 - أولاد جلال</option>
+                <option value="52 - برج باجي مختار">52 - برج باجي مختار</option>
+                <option value="53 - بني عباس">53 - بني عباس</option>
+                <option value="54 - تيميمون">54 - تيميمون</option>
+                <option value="55 - تقرت">55 - تقرت</option>
+                <option value="56 - جانت">56 - جانت</option>
+                <option value="57 - إن صالح">57 - إن صالح</option>
+                <option value="58 - إن قزام">58 - إن قزام</option>
+                <option value="59 - أفلو">59 - أفلو</option>
+                <option value="60 - بريكة">60 - بريكة</option>
+                <option value="61 - قصر الشلالة">61 - قصر الشلالة</option>
+                <option value="62 - مسعد">62 - مسعد</option>
+                <option value="63 - عين وسارة">63 - عين وسارة</option>
+                <option value="64 - بوسعادة">64 - بوسعادة</option>
+                <option value="65 - الأبيض سيدي الشيخ">
+                  65 - الأبيض سيدي الشيخ
+                </option>
+                <option value="66 - قصر البخاري">66 - قصر البخاري</option>
+                <option value="67 - العريشة">67 - العريشة</option>
+                <option value="68 - تاجموت">68 - تاجموت</option>
+                <option value="69 - معاذة">69 - معاذة</option>
+              </select>
+              <label
+                for="wilaya"
+                class="absolute text-xs text-amber-900/70 right-3 top-3.5 pointer-events-none transition-all duration-200 origin-right peer-focus:-translate-y-2.5 peer-focus:scale-75 peer-focus:text-amber-800 peer-not-placeholder-shown:-translate-y-2.5 peer-not-placeholder-shown:scale-75 peer-not-placeholder-shown:text-amber-800 peer-valid:-translate-y-2.5 peer-valid:scale-75 peer-valid:text-amber-800"
+              >
+                اختر ولايتك
+              </label>
+              <span
+                id="wilaya-error"
+                class="absolute right-1 bottom-0 text-[10px] text-red-600 hidden"
+              >
+                يرجى اختيار الولاية
+              </span>
+            </div>
+
+            <!-- البلدية -->
+            <div class="relative w-full pb-3">
+              <input
+                id="commune"
+                type="text"
+                required
+                placeholder=" "
+                class="peer w-full px-3 pt-4 pb-1 text-xs sm:text-sm font-medium text-amber-950 focus:text-amber-950 bg-[#FFFDF7] border border-amber-950/25 rounded-xl outline-none transition-all duration-300 focus:border-amber-700 focus:shadow-[0_0_14px_rgba(180,83,9,0.28)]"
+              />
+              <label
+                for="commune"
+                class="absolute text-xs text-amber-900/70 right-3 top-3.5 pointer-events-none transition-all duration-200 origin-right peer-focus:-translate-y-2.5 peer-focus:scale-75 peer-focus:text-amber-800 peer-not-placeholder-shown:-translate-y-2.5 peer-not-placeholder-shown:scale-75 peer-not-placeholder-shown:text-amber-800 peer-valid:-translate-y-2.5 peer-valid:scale-75 peer-valid:text-amber-800"
+              >
+                البلدية
+              </label>
+              <span
+                id="commune-error"
+                class="absolute right-1 bottom-0 text-[10px] text-red-600 hidden"
+              >
+                يرجى إدخال البلدية
+              </span>
+            </div>
+
+            <!-- الكمية -->
+            <div class="relative w-full mb-2 pb-3">
+              <input
+                id="quantity"
+                type="number"
+                value=""
+                step="1"
+                required
+                placeholder=" "
+                class="peer w-full px-3 pt-5 pb-1 text-xs sm:text-sm font-medium text-amber-950 focus:text-amber-950 bg-[#FFFDF7] border border-amber-950/25 rounded-xl outline-none transition-all duration-300 focus:border-amber-700 focus:shadow-[0_0_14px_rgba(180,83,9,0.28)]"
+              />
+              <label
+                for="quantity"
+                class="absolute text-xs text-amber-900/70 right-3 top-3.5 pointer-events-none transition-all duration-200 origin-right peer-focus:-translate-y-2.5 peer-focus:scale-75 peer-focus:text-amber-800 peer-not-placeholder-shown:-translate-y-2.5 peer-not-placeholder-shown:scale-75 peer-not-placeholder-shown:text-amber-800 peer-valid:-translate-y-2.5 peer-valid:scale-75 peer-valid:text-amber-800"
+              >
+                الكمية
+              </label>
+              <span
+                id="quantity-error"
+                class="absolute right-1 bottom-0 text-[10px] text-red-600 hidden"
+              >
+                يجب أن تكون الكمية أكبر من الصفر
+              </span>
+            </div>
+
+            <!-- زر الإرسال -->
+            <div>
+              <button
+                id="formbtn"
+                type="submit"
+                class="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-br from-emerald-500 via-emerald-600 to-green-700 hover:from-emerald-400 hover:to-green-800 text-white text-xs sm:text-sm font-bold rounded-xl py-2.5 px-4 transition cursor-pointer"
+              >
+                <i class="fab fa-whatsapp text-base" aria-hidden="true"></i>
+                <span>إرسال الطلب عبر واتساب</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social & Footer -->
+    <footer
+      id="socials"
+      dir="rtl"
+      class="mt-8 border-t border-amber-900/15 bg-amber-50/70 text-amber-950"
+    >
+      <div class="max-w-4xl mx-auto px-4 py-10 space-y-8">
+        <div class="text-center space-y-2">
+          <span
+            class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-800 bg-[#FFFDF7] border border-amber-900/15 px-3 py-1 rounded-full shadow-2xs"
+          >
+            <i
+              class="fa-solid fa-sparkles text-amber-600"
+              aria-hidden="true"
+            ></i>
+            <span>حساباتنا ومنصاتنا الرسمية</span>
+          </span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-amber-950">
+            تواصل مع أبو منة
+          </h2>
+          <p class="text-xs sm:text-sm text-amber-900/80 max-w-md mx-auto">
+            تابع جديدنا، آراء الزبائن، وعروض التوصيل عبر منصاتنا.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+          <a
+            href="https://www.facebook.com/share/1K9oWqbBS8/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group flex items-center justify-center gap-2 rounded-xl bg-[#FFFDF7] border border-amber-900/15 hover:border-amber-700/40 px-3.5 py-3 text-xs sm:text-sm font-bold text-amber-950 shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all"
+          >
+            <i
+              class="fab fa-facebook-f text-amber-800 group-hover:text-amber-600 text-sm transition-colors"
+              aria-hidden="true"
+            ></i>
+            <span>فيسبوك</span>
+          </a>
+
+          <a
+            href="https://www.facebook.com/share/1EEAqiSmbW/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group flex items-center justify-center gap-2 rounded-xl bg-[#FFFDF7] border border-amber-900/15 hover:border-amber-700/40 px-3.5 py-3 text-xs sm:text-sm font-bold text-amber-950 shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all"
+          >
+            <i
+              class="fa-regular fa-flag text-amber-800 group-hover:text-amber-600 text-sm transition-colors"
+              aria-hidden="true"
+            ></i>
+            <span>صفحة فيسبوك</span>
+          </a>
+
+          <a
+            href="https://www.instagram.com/tjrm1853?cnvx=d203djZ0eTdoZndy"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group flex items-center justify-center gap-2 rounded-xl bg-[#FFFDF7] border border-amber-900/15 hover:border-amber-700/40 px-3.5 py-3 text-xs sm:text-sm font-bold text-amber-950 shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all"
+          >
+            <i
+              class="fab fa-instagram text-amber-800 group-hover:text-amber-600 text-sm transition-colors"
+              aria-hidden="true"
+            ></i>
+            <span>إنستغرام</span>
+          </a>
+
+          <a
+            href="https://www.tiktok.com/@user2632861576597?_r=1"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group flex items-center justify-center gap-2 rounded-xl bg-[#FFFDF7] border border-amber-900/15 hover:border-amber-700/40 px-3.5 py-3 text-xs sm:text-sm font-bold text-amber-950 shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all"
+          >
+            <i
+              class="fab fa-tiktok text-amber-800 group-hover:text-amber-600 text-sm transition-colors"
+              aria-hidden="true"
+            ></i>
+            <span>تيك توك</span>
+          </a>
+
+          <a
+            href="https://wa.me/213655020761"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="col-span-2 sm:col-span-1 group flex items-center justify-center gap-2 rounded-xl bg-[#FFFDF7] border border-amber-900/15 hover:border-amber-700/40 px-3.5 py-3 text-xs sm:text-sm font-bold text-amber-950 shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all"
+          >
+            <i
+              class="fab fa-whatsapp text-amber-800 group-hover:text-amber-600 text-sm transition-colors"
+              aria-hidden="true"
+            ></i>
+            <span>واتساب</span>
+          </a>
+        </div>
+
+        <div
+          class="pt-6 border-t border-amber-900/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-right text-xs text-amber-900/80"
+        >
+          <p class="font-semibold text-amber-950">
+            أبو منة — جودة تليق باختيارك
+          </p>
+          <p dir="ltr" class="font-medium">
+            © 2027 Abo Minna. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>
